@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About FLUX — Motion graphics and brand design studio founded by Victor Fung. Ten years of experience across the US and Hong Kong.">
+    <title>About — FLUX Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300&family=Manrope:wght@500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .bts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+        @media (max-width: 640px) { .bts-grid { grid-template-columns: 1fr 1fr; } }
+        .bts-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-items">
+            <a href="index.html" class="nav-logo" aria-label="FLUX — Home">
+                <img src="Project%20thumb%20nail/SVG/Logo%20%26%20Menu.svg" alt="FLUX">
+            </a>
+            <div class="nav-right" id="navRight">
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="mailto:todesignhk@gmail.com" class="nav-contact">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="mailto:todesignhk@gmail.com" class="nav-contact">Contact</a>
+    </div>
+
+    <main class="page-body">
+
+        <!-- ========== INTRO ========== -->
+        <section class="section">
+            <div style="max-width:1920px; margin:0 auto;">
+                <div class="about-intro-grid">
+                    <!-- Left sidebar -->
+                    <div class="about-sidebar">
+                        <div class="about-sidebar-item">
+                            <p class="label" style="margin-bottom:0.75rem;">Founder:</p>
+                            <p style="font-size:1rem; font-weight:600;">Victor Fung</p>
+                        </div>
+                        <div class="about-sidebar-item">
+                            <p class="label" style="margin-bottom:0.5rem;">Studio</p>
+                            <p style="font-size:0.8125rem; color:rgba(0,0,0,0.5); line-height:1.6;">FLUX Limited<br>Hong Kong</p>
+                        </div>
+                        <div class="about-sidebar-item">
+                            <p class="label" style="margin-bottom:0.5rem;">Contact</p>
+                            <a href="mailto:todesignhk@gmail.com" style="font-size:0.8125rem; color:rgba(0,0,0,0.5); text-decoration:none; word-break:break-all;">todesignhk@gmail.com</a>
+                        </div>
+                    </div>
+                    <!-- Main content -->
+                    <div class="about-main">
+                        <h1 class="about-role fade-in-up">Brand Director</h1>
+                        <p class="about-bio fade-in-up">
+                            With ten years of experience across the US and Hong Kong, I've navigated every professional tier from agile startups and creative agencies to structured corporate teams. I bring a signature hustle and a commitment to consistency to every project, whether collaborating with a large-scale team of designers or managing the entire lifecycle of a solo venture from client intake to final execution.
+                        </p>
+                        <p class="about-bio fade-in-up" style="margin-top:1.5rem;">
+                            I am now channeling this diverse global expertise into the launch of my own agency, where I transform complex visions into polished, impactful results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SHOWREEL VIDEO ========== -->
+        <!--
+            Replace 'YOUR_REEL_VIDEO_ID' with your YouTube showreel video ID.
+        -->
+        <section class="video-section">
+            <div style="max-width:1920px; margin:0 auto;">
+                <div class="video-wrap" onclick="openModal('zptmw7xKpxU')">
+                    <img
+                        class="video-poster"
+                        src="Project%20thumb%20nail/PNG/polyu%201.png"
+                        alt="FLUX Showreel">
+                    <button class="video-play-btn" aria-label="Play showreel">
+                        <div class="play-btn">
+                            <div class="play-triangle"></div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== BEHIND THE SCENES ========== -->
+        <section class="section">
+            <div class="section-inner" style="padding-bottom:1.5rem;">
+                <p class="label">Behind the scenes</p>
+            </div>
+            <div class="bts-grid">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_CLO_Hero_videos_summit_bts_2.png" alt="Behind the scenes — CLO Summit">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_Good_Note_BTS_3.png" alt="Behind the scenes — Good Note">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_CLO_Hero_videos_summit_bts_.png" alt="Behind the scenes — CLO Summit">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_CLO_IND_summit_bts_1.png" alt="Behind the scenes — CLO IND Summit">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_CLO_IND_summit_bts_2.png" alt="Behind the scenes — CLO IND Summit">
+                <img class="bts-img" src="Project%20thumb%20nail/PNG/Flux_CLO_IND_summit_bts_3.png" alt="Behind the scenes — CLO IND Summit">
+            </div>
+        </section>
+
+        <!-- ========== DESIGN PHILOSOPHY ========== -->
+        <section class="section philosophy-dark">
+            <div class="two-col-section">
+                <div class="two-col-label">
+                    <p class="section-h3">Design Philosophy:</p>
+                </div>
+                <div class="philosophy-content">
+                    <p class="philosophy-text fade-in-up">
+                        "Design starts with observation, not execution. By listening and feeling for the core of a problem, I forgo the pursuit of 'perfection' to find the solution that fits the context best."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== OUR DEAR CLIENT ========== -->
+        <section class="section-divide">
+            <div class="two-col-section">
+                <div class="two-col-label">
+                    <p class="section-h3">Our Dear Client</p>
+                </div>
+                <div class="client-content">
+                    <p class="philosophy-text fade-in-up">
+                        Trust us to be your brand's personal tailor, ensuring your strategy fits as well as your aesthetic. We deliver professional results designed specifically for your company's growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT CTA ========== -->
+        <section class="section">
+            <div class="section-inner--lg" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:2rem;">
+                <div>
+                    <p class="label" style="margin-bottom:0.75rem;">Let's work together</p>
+                    <h2 style="font-family:'Manrope',sans-serif; font-weight:600; font-size:clamp(1.75rem,3vw,3rem); letter-spacing:-0.02em; line-height:1.2;">
+                        Have a project in mind?
+                    </h2>
+                </div>
+                <a
+                    href="mailto:todesignhk@gmail.com"
+                    style="border:1px solid #000; padding:1rem 2.5rem; font-size:0.6875rem; letter-spacing:0.12em; text-transform:uppercase; color:#000; text-decoration:none; transition:background 0.2s, color 0.2s; white-space:nowrap;"
+                    onmouseover="this.style.background='#000'; this.style.color='#fff';"
+                    onmouseout="this.style.background=''; this.style.color='#000';">
+                    Get in touch →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-contact-col">
+                <span class="footer-col-label">Contact us</span>
+                <a href="mailto:todesignhk@gmail.com" class="footer-email">todesignhk@gmail.com</a>
+            </div>
+            <div class="footer-copy-col">
+                <p class="footer-copy-year">Flux © 2026</p>
+                <p class="footer-copy-desc">Empower your business with strategic insights, innovative solutions, & expert guidance for sustainable growth and success</p>
+            </div>
+        </div>
+        <div class="footer-social-row">
+            <a href="https://www.instagram.com/fluxofficialhk/" target="_blank" rel="noopener" aria-label="Instagram" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/Instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com/in/siu-to-victor-fung" target="_blank" rel="noopener" aria-label="LinkedIn" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/Linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://www.behance.net/fluxhkofficial" target="_blank" rel="noopener" aria-label="Behance" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/behance.svg" alt="Behance">
+            </a>
+            <a href="https://www.youtube.com/@FLUXHKOFFICIAL" target="_blank" rel="noopener" aria-label="YouTube" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/youtube.svg" alt="YouTube">
+            </a>
+        </div>
+        <div class="footer-wordmark-wrap">
+            <img
+                src="Project%20thumb%20nail/SVG/FLUX_footer_logo.svg"
+                alt="FLUX"
+                class="footer-wordmark-img"
+                onerror="this.style.display='none'; document.getElementById('wm-fb').style.display='block';">
+            <div id="wm-fb" class="footer-wordmark-fallback" style="display:none;">FLUX</div>
+        </div>
+        <div class="footer-bottom">
+            <img src="Project%20thumb%20nail/SVG/Logo%20%26%20Menu.svg" alt="FLUX" class="footer-bottom-logo">
+            <span>Designed in 20—26</span>
+        </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div id="modal" role="dialog" aria-modal="true" aria-label="Project video">
+        <button id="modal-close" aria-label="Close video">×</button>
+        <div class="modal-inner">
+            <iframe id="modal-iframe" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture"></iframe>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

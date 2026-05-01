@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FLUX — Motion graphics and brand design studio. Full CGI production, summit branding, and visual experiences that command attention.">
+    <title>FLUX — Motion Graphics & Brand Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300&family=Manrope:wght@500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Highlights grid - keep visible info below on landing */
+        .highlight-info { padding: 0.75rem 0 0.25rem; }
+        .highlight-info-type { font-size: 0.5625rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(0,0,0,0.38); margin-bottom: 0.15rem; }
+        .highlight-info-title { font-size: 0.875rem; font-weight: 500; }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-items">
+            <a href="index.html" class="nav-logo" aria-label="FLUX — Home">
+                <img src="Project%20thumb%20nail/SVG/Logo%20%26%20Menu.svg" alt="FLUX">
+            </a>
+            <div class="nav-right" id="navRight">
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="mailto:todesignhk@gmail.com" class="nav-contact">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="mailto:todesignhk@gmail.com" class="nav-contact">Contact</a>
+    </div>
+
+    <main class="page-body">
+
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <img
+                class="hero-img"
+                src="Project%20thumb%20nail/PNG/Flux_thumb_nail_.png"
+                alt="FLUX Showreel Still">
+            <div class="hero-overlay">
+                <!--
+                    Replace 'YOUR_REEL_VIDEO_ID' with your YouTube video ID.
+                    Example: if your video URL is youtube.com/watch?v=abc123, use 'abc123'.
+                -->
+                <button class="play-btn" onclick="openModal('yYvvjkOz98Y')" aria-label="Play showreel">
+                    <div class="play-triangle"></div>
+                </button>
+            </div>
+            <span class="hero-label">FLUX Studio — Showreel</span>
+        </section>
+
+        <!-- ========== TAGLINE ========== -->
+        <section class="tagline-section">
+            <div class="tagline-inner">
+                <span class="tagline-arrow">→</span>
+                <h1 class="tagline-text">
+                    Impact isn't accidental. It's the result of honest strategy, tough conversations, and the momentum of shared intuition.
+                </h1>
+            </div>
+        </section>
+
+        <!-- ========== WORK HIGHLIGHTS ========== -->
+        <section class="section">
+            <div class="section-inner">
+                <!-- Header row -->
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+                    <span class="label label--dark" style="opacity:0.5;">Work — Highlights</span>
+                    <a href="work.html" style="font-size:0.625rem; letter-spacing:0.12em; text-transform:uppercase; color:#000; text-decoration:none; display:inline-flex; align-items:center; gap:6px; transition:opacity 0.2s;" onmouseover="this.style.opacity=0.4" onmouseout="this.style.opacity=1">
+                        View all work →
+                    </a>
+                </div>
+
+                <!-- 2×2 project grid -->
+                <div class="projects-grid" style="gap:3px;">
+
+                    <!-- 1: Craftology — YouTube -->
+                    <div class="project-card-wrap" onclick="openModal('jACVJdvzrDI')" role="button" tabindex="0" aria-label="View Craftology project">
+                        <div class="project-card">
+                            <img src="Project%20thumb%20nail/PNG/Flux_Craftology_thumb_nail_.png" alt="Craftology — Full CGI Production">
+                            <div class="card-overlay">
+                                <p class="card-type">Full CGI Production</p>
+                                <p class="card-title">Craftology</p>
+                                <p class="card-cta">Play →</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2: CLO Summit — Behance -->
+                    <a href="https://www.behance.net/gallery/248393599/Summit-Branding-CLO-individual-summit" target="_blank" rel="noopener" class="project-card-wrap" aria-label="View CLO Summit project">
+                        <div class="project-card">
+                            <img src="Project%20thumb%20nail/PNG/Flux_CLO%20IND%20summit_thumb_nail_.png" alt="CLO Individual Summit — Summit Branding">
+                            <div class="card-overlay">
+                                <p class="card-type">Summit Branding</p>
+                                <p class="card-title">CLO Individual Summit</p>
+                                <p class="card-cta">View →</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 3: M.A.C — Behance -->
+                    <a href="https://www.behance.net/gallery/248394467/Full-CGI-Production-MAC-2024-campaign" target="_blank" rel="noopener" class="project-card-wrap" aria-label="View M.A.C project">
+                        <div class="project-card">
+                            <img src="Project%20thumb%20nail/PNG/Flux_MAC_2023_thumb_nail_.png" alt="M.A.C 2024 Campaign — Full CGI Production">
+                            <div class="card-overlay">
+                                <p class="card-type">Full CGI Production</p>
+                                <p class="card-title">M.A.C 2024 Campaign</p>
+                                <p class="card-cta">View →</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- 4: Neo Shibuya — Behance -->
+                    <a href="https://www.behance.net/gallery/248401649/Naked-Eye-DOOH-Neo-Shibuya-cross" target="_blank" rel="noopener" class="project-card-wrap" aria-label="View Neo Shibuya project">
+                        <div class="project-card">
+                            <img src="Project%20thumb%20nail/PNG/Flux_Shubu_thumb_nail_.png" alt="Neo Shibuya Cross — Naked Eye DOOH">
+                            <div class="card-overlay">
+                                <p class="card-type">Naked Eye DOOH</p>
+                                <p class="card-title">Neo Shibuya Cross</p>
+                                <p class="card-cta">View →</p>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== OUR MISSION ========== -->
+        <section>
+            <div class="two-col-section">
+                <div class="two-col-label">
+                    <p class="section-h3">Our mission:</p>
+                </div>
+                <div class="mission-content">
+                    <h2 class="section-h2 fade-in-up">Your brand shouldn't just exist—it should command the room.</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section>
+            <div class="two-col-section">
+                <div class="two-col-label">
+                    <p class="section-h3">Services:</p>
+                </div>
+                <div class="services-content">
+                    <div class="svc-grid">
+                        <div class="svc-item">
+                            <span class="svc-name">Brand Identity Design</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">Motion Graphics</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">AI Campaign</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">Event / Summit</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">TVC / Film</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">FOOH</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <div class="svc-item">
+                            <span class="svc-name">Photography</span>
+                            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 1L1 7M1 7L7 13M1 7H19" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== QUOTE ========== -->
+        <section class="quote-section">
+            <div class="quote-two-col">
+                <div class="quote-speech-col">
+                    <img src="Project%20thumb%20nail/SVG/Speech%20Mark.svg" class="quote-speech-img" alt="">
+                </div>
+                <div class="quote-content-col">
+                    <blockquote class="quote-body fade-in-up">
+                        "Static brands are born from easy answers. We prefer the honest friction that turns intuition into an identity with a pulse."
+                    </blockquote>
+                    <div class="quote-author-row">
+                        <div class="quote-avatar">
+                            <img src="Project%20thumb%20nail/PNG/victor_profile_pic.png" alt="Victor Fung">
+                        </div>
+                        <div>
+                            <p class="quote-author-name">Victor Fung</p>
+                            <p class="quote-author-role">Founder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== BRANDS MARQUEE ========== -->
+        <section class="brands-section">
+            <div class="brands-inner">
+                <div class="brands-header">
+                    <h3 class="brands-title">Brands that work with us before:</h3>
+                    <p class="brands-desc">"For years, I've partnered with industry leaders and visionary brands to transform design into a sharp competitive edge."</p>
+                </div>
+                <div class="brands-marquee-wrap">
+                    <!-- Track duplicated for seamless infinite scroll -->
+                    <div class="brands-track">
+                        <div class="brands-list">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-1.svg" alt="La Mer">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-2.svg" alt="Estée Lauder">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-3.svg" alt="M·A·C">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-4.svg" alt="ASICS">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-5.svg" alt="Red Bull">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-6.svg" alt="DJI">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-7.svg" alt="Goodnotes">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-8.svg" alt="GP Batteries">
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="brands-list" aria-hidden="true">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-1.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-2.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-3.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-4.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-5.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-6.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-7.svg" alt="">
+                            <img src="Project%20thumb%20nail/SVG/Brand's%20logo-8.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-contact-col">
+                <span class="footer-col-label">Contact us</span>
+                <a href="mailto:todesignhk@gmail.com" class="footer-email">todesignhk@gmail.com</a>
+            </div>
+            <div class="footer-copy-col">
+                <p class="footer-copy-year">Flux © 2026</p>
+                <p class="footer-copy-desc">Empower your business with strategic insights, innovative solutions, & expert guidance for sustainable growth and success</p>
+            </div>
+        </div>
+        <div class="footer-social-row">
+            <a href="https://www.instagram.com/fluxofficialhk/" target="_blank" rel="noopener" aria-label="Instagram" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/Instagram.svg" alt="Instagram">
+            </a>
+            <a href="https://www.linkedin.com/in/siu-to-victor-fung" target="_blank" rel="noopener" aria-label="LinkedIn" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/Linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://www.behance.net/fluxhkofficial" target="_blank" rel="noopener" aria-label="Behance" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/behance.svg" alt="Behance">
+            </a>
+            <a href="https://www.youtube.com/@FLUXHKOFFICIAL" target="_blank" rel="noopener" aria-label="YouTube" class="footer-social-cell">
+                <img src="Project%20thumb%20nail/SVG/youtube.svg" alt="YouTube">
+            </a>
+        </div>
+        <div class="footer-wordmark-wrap">
+            <img
+                src="Project%20thumb%20nail/SVG/FLUX_footer_logo.svg"
+                alt="FLUX"
+                class="footer-wordmark-img"
+                onerror="this.style.display='none'; document.getElementById('wm-fb').style.display='block';">
+            <div id="wm-fb" class="footer-wordmark-fallback" style="display:none;">FLUX</div>
+        </div>
+        <div class="footer-bottom">
+            <img src="Project%20thumb%20nail/SVG/Logo%20%26%20Menu.svg" alt="FLUX" class="footer-bottom-logo">
+            <span>Designed in 20—26</span>
+        </div>
+    </footer>
+
+    <!-- VIDEO MODAL -->
+    <div id="modal" role="dialog" aria-modal="true" aria-label="Project video">
+        <button id="modal-close" aria-label="Close video">×</button>
+        <div class="modal-inner">
+            <iframe id="modal-iframe" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture"></iframe>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
